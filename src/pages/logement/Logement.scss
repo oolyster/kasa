@@ -1,0 +1,23 @@
+h1 {
+  font-family: "Montserrat", sans-serif;
+  font-size: 36px;
+  font-weight: 500;
+  line-height: 42px;
+  color: #ff6060;
+}
+
+.logement-collapses {
+  display: flex;
+  gap: 5%;
+  align-items: flex-start;
+
+  .collapse-element {
+    width: 100%;
+    flex: 1 1 auto;
+  }
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+    gap: 0;
+  }
+}
