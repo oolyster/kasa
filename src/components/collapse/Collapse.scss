@@ -1,10 +1,15 @@
 .collapse-element {
-  width: 90%;
+  width: 82%;
   height: 5.5vh;
   font-family: "Montserrat", sans-serif;
-  margin-top: 2%;
+  margin-top: 3vh;
   transition-duration: 1s;
   overflow: hidden;
+
+  @media (max-width: 768px) {
+    width: 100%;
+    margin-top: 1vh;
+  }
 
   h3 {
     display: flex;
@@ -12,12 +17,18 @@
     background-color: #ff6060;
     color: white;
     height: 5.5vh;
-    border-radius: 10px;
+    border-radius: 5px;
     position: relative;
     z-index: 2;
     margin: 0;
     padding-left: 2%;
-    font-size: 18px;
+    font-size: 24px;
+
+    @media (max-width: 768px) {
+      height: 4vh;
+      font-size: 13px;
+      padding-left: 3%;
+    }
 
     i {
       position: absolute;
@@ -26,6 +37,11 @@
       margin-right: 2%;
       font-size: 1.5rem;
       transition-duration: 0.5s;
+
+      @media (max-width: 768px) {
+        right: 3%;
+        font-size: 3vw;
+      }
     }
   }
 
@@ -52,39 +68,6 @@
     p {
       transform: translateY(0);
       opacity: 1;
-      transition-duration: 0.5s;
-    }
-  }
-}
-
-@media (max-width: 768px) {
-  .collapse-element {
-    width: 100%;
-
-    h3 {
-      height: 4vh;
-      font-size: 13px;
-      padding-left: 3%;
-
-      i {
-        font-size: 3vw;
-        right: 3%;
-      }
-    }
-
-    p {
-      font-size: 1.5vh;
-    }
-
-    &.active {
-      i {
-        rotate: -180deg;
-      }
-
-      p {
-        transform: translateY(0);
-        opacity: 1;
-      }
     }
   }
 }
