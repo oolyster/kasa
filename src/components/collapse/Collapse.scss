@@ -1,14 +1,11 @@
 .collapse-element {
   width: 82%;
-  height: 5.5vh;
   font-family: "Montserrat", sans-serif;
   margin-top: 3vh;
-  transition-duration: 1s;
-  overflow: hidden;
 
   @media (max-width: 768px) {
     width: 100%;
-    margin-top: 1vh;
+    margin-top: 2.5vh;
   }
 
   h3 {
@@ -55,9 +52,19 @@
     font-weight: 500;
     margin: 0;
     padding: 1rem;
-    transform: translateY(-15vh);
     opacity: 0;
     transition-duration: 0.5s;
+  }
+
+  .collapse-content {
+    display: grid;
+    grid-template-rows: 0fr; // fermé
+    transition: grid-template-rows 0.5s;
+
+    > div {
+      overflow: hidden;
+      min-height: 0;
+    }
   }
 
   &.active {
@@ -66,8 +73,11 @@
     }
 
     p {
-      transform: translateY(0);
       opacity: 1;
+    }
+
+    .collapse-content {
+      grid-template-rows: 1fr;
     }
   }
 }
