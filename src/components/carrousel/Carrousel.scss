@@ -1,12 +1,17 @@
 .carrousel-frame {
   position: relative;
-  overflow: hidden;
-  border-radius: 25px;
-  width: 100%;
-  aspect-ratio: 1/0.415;
   display: flex;
   align-items: center;
   justify-content: center;
+  width: 100%;
+  height: 34vh;
+  overflow: hidden;
+  border-radius: 10px;
+
+  @media (min-width: 768px) {
+    height: 46vh;
+    border-radius: 25px;
+  }
 
   img {
     width: 100%;
@@ -24,40 +29,34 @@
 
   .left-right-arrows {
     position: absolute;
-    width: 100%;
-    height: auto;
     display: flex;
-    align-items: center;
     justify-content: space-between;
+    width: 100%;
 
     span {
+      padding: 0 10px;
       color: white;
-      font-size: 8vw;
-      margin: 2%;
-
+      font-size: 24px;
       cursor: pointer;
+
+      @media (min-width: 768px) {
+        padding: 0 20px;
+        font-size: 48px;
+      }
     }
   }
 
   p {
+    display: none; // compteur masqué en mobile
     position: absolute;
+    bottom: 15px;
+    margin: 0;
     color: white;
-    bottom: 1%;
-  }
-}
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
 
-@media (max-width: 768px) {
-  .carrousel-frame {
-    border-radius: 10px;
-    width: 100%;
-    height: 35vh;
-
-    .left-right-arrows span {
-      font-size: 7vw;
-    }
-
-    p {
-      display: none;
+    @media (min-width: 768px) {
+      display: block;
     }
   }
 }
