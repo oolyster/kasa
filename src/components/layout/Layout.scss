@@ -8,3 +8,10 @@ main {
   flex: 1;
   padding: 1rem;
 }
+
+.container > header,
+.container > main {
+  align-self: center;
+  width: calc(100% - 2rem);
+  max-width: calc(1240px - 2rem); // 2rem = padding gauche + droit
+}

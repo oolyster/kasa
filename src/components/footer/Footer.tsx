@@ -8,7 +8,7 @@ export const Footer:React.FC = () => {
     return (
         <footer>
             <img src={logo} alt="logo Kasa" />
-            <p>(C)2020 Kasa. All rights reserved</p>
+            <p>© 2020 Kasa. All rights reserved</p>
         </footer>
     )
 }
