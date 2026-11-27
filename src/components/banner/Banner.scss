@@ -13,23 +13,27 @@
 
   @media (min-width: 768px) {
     height: 25vh;
+    margin-bottom: 43px;
     border-radius: 25px;
   }
 
-  & h1 {
-    margin: 0 0 0 1rem;
-    font-family: "Montserrat", sans-serif;
-    font-weight: 700;
-    font-size: 24px;
+  h1 {
+    margin: 0 1rem;
     color: #fff;
+    font-family: "Montserrat", sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1;
     text-shadow: 1px 1px 3px black;
-    width: 80%;
 
     @media (min-width: 768px) {
       width: 100%;
-      font-size: 38px;
+      font-size: 48px;
       text-align: center;
-      line-height: 50px;
+
+      br {
+        display: none; // titre sur une seule ligne
+      }
     }
   }
 }

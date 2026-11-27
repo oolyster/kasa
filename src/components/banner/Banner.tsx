@@ -1,9 +1,9 @@
-import React from "react";
-import "./Banner.scss"; 
+import React, { type ReactNode } from "react";
+import "./Banner.scss";
 
 interface BannerProps {
     image:string,
-    title?:string
+    title?:ReactNode
 }
 
 export const Banner:React.FC<BannerProps> = ({image, title}) => {

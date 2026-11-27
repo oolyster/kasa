@@ -9,7 +9,7 @@ import { GalleryCard, type CardData } from "../../components/galleryCard/Gallery
 export const Home:React.FC = () => {
     return (
         <>
-            <Banner image={bannerImg} title="Chez vous, partout et ailleurs" />
+            <Banner image={bannerImg} title={<>Chez vous, <br />partout et ailleurs</>} />
             <section className="gallery">
                 {logements.map((cardDataParent:CardData)=> (
                     <GalleryCard key={cardDataParent.id} cardData={cardDataParent} />

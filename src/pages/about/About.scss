@@ -9,4 +9,8 @@
   & p {
     font-weight: 500;
   }
+
+  @media (min-width: 768px) {
+    margin-top: -28px;
+  }
 }
