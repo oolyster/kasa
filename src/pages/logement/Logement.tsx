@@ -15,7 +15,7 @@ export const Logement:React.FC = () => {
     }
     return (
         <div className="housing-section">
-            <Carrousel id={id} />
+            <Carrousel pictures={logement.pictures} />
             <div className="housing-info">
                 <div className='title-and-location'>
                     <h2>{logement.title}</h2>
