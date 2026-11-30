@@ -19,7 +19,10 @@ export const Collapse:React.FC<CollapseProps> = ({title, content}) => {
     return (
     <div className={`collapse-element ${isActive ? "active" : ""}`}>
         <h3>
-            { title } <i className="fa-solid fa-chevron-up" onClick={toggleCollapse}></i>
+            <button type="button" onClick={toggleCollapse} aria-expanded={isActive}>
+                { title }
+                <i className="fa-solid fa-chevron-up" aria-hidden="true"></i>
+            </button>
         </h3>
         <div className="collapse-content">
             <div>
