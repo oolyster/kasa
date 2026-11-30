@@ -22,8 +22,8 @@ Application web de location d'appartements entre particuliers, réalisée dans l
 Prérequis : Node.js 20.19 ou plus récent (version 20), ou 22.12 et plus.
 
 ```bash
-git clone <adresse-du-depot>
-cd <nom-du-dossier>
+git clone git@github.com:oolyster/kasa.git
+cd frontend
 npm install
 npm start
 ```
