@@ -33,11 +33,18 @@
     justify-content: space-between;
     width: 100%;
 
-    span {
+    button {
       padding: 0 10px;
+      border: none;
+      background: none;
       color: white;
       font-size: 24px;
       cursor: pointer;
+
+      &:focus-visible {
+        outline: 2px solid white;
+        outline-offset: -4px; // le cadre masque ce qui dépasse
+      }
 
       @media (min-width: 768px) {
         padding: 0 20px;

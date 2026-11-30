@@ -23,8 +23,12 @@ export const Carrousel:React.FC<CarrouselProps> = ({pictures}) => {
             {pictures.length > 1 && 
                 <>
                     <div className="left-right-arrows">
-                        <span onClick={prevImage}><i className="fa-solid fa-chevron-left"></i></span>
-                        <span onClick={nextImage}><i className="fa-solid fa-chevron-right"></i></span>
+                        <button type="button" onClick={prevImage} aria-label="Image précédente">
+                            <i className="fa-solid fa-chevron-left" aria-hidden="true"></i>
+                        </button>
+                        <button type="button" onClick={nextImage} aria-label="Image suivante">
+                            <i className="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                        </button>
                     </div>
                     <p>{currentIndexImage + 1} / {pictures.length}</p>
                 </>
