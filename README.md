@@ -23,7 +23,7 @@ Prérequis : Node.js 20.19 ou plus récent (version 20), ou 22.12 et plus.
 
 ```bash
 git clone git@github.com:oolyster/kasa.git
-cd frontend
+cd kasa
 npm install
 npm start
 ```
